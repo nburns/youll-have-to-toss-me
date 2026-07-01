@@ -1,0 +1,150 @@
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --bg: #0a0a0a;
+  --fg: #f0f0f0;
+  --dim: #666;
+  --accent: #e8f542;
+  --danger: #f54242;
+}
+
+html, body {
+  height: 100%;
+  background: var(--bg);
+  color: var(--fg);
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  overscroll-behavior: none;
+  user-select: none;
+}
+
+#app {
+  height: 100dvh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem;
+  text-align: center;
+}
+
+.screen {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1.5rem;
+  width: 100%;
+  max-width: 360px;
+}
+
+.screen.hidden {
+  display: none;
+}
+
+.label {
+  font-size: 1.2rem;
+  font-weight: 600;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--dim);
+}
+
+.btn-link {
+  background: none;
+  border: none;
+  color: var(--dim);
+  font-size: 0.85rem;
+  cursor: pointer;
+  padding: 0.25rem;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.big-number {
+  font-size: 6rem;
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: -0.02em;
+  color: var(--fg);
+}
+
+.big-number.accent { color: var(--accent); }
+.big-number.dim { color: #222; }
+
+.big-number .unit {
+  font-size: 1.5rem;
+  font-weight: 400;
+  color: var(--dim);
+  margin-left: 0.25rem;
+}
+
+.subtitle {
+  font-size: 1rem;
+  color: var(--dim);
+}
+
+.btn {
+  padding: 1rem 2.5rem;
+  font-size: 1rem;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  border: none;
+  border-radius: 999px;
+  cursor: pointer;
+  background: var(--fg);
+  color: var(--bg);
+  -webkit-tap-highlight-color: transparent;
+  transition: opacity 0.1s;
+}
+
+.btn:active {
+  opacity: 0.7;
+}
+
+.btn.secondary {
+  background: transparent;
+  color: var(--dim);
+  border: 1px solid #333;
+}
+
+.status {
+  font-size: 1.4rem;
+  font-weight: 600;
+}
+
+.status.in-air {
+  color: var(--accent);
+}
+
+.status.dropped {
+  color: var(--danger);
+}
+
+.stats-row {
+  display: flex;
+  gap: 2rem;
+  color: var(--dim);
+  font-size: 0.85rem;
+}
+
+.stats-row span strong {
+  color: var(--fg);
+  display: block;
+  font-size: 1.1rem;
+}
+
+.recalibrate {
+  position: fixed;
+  bottom: 2rem;
+  right: 1.5rem;
+  font-size: 0.75rem;
+  color: #333;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0.5rem;
+}
